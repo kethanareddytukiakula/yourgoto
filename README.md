@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # Hotel Booking Website
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+# yougoto-hotel-booking-wesite-
+>>>>>>> ae8c202b564e910f900930bbe9096a7536fe73c6
